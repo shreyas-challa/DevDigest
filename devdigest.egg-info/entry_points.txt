@@ -1,0 +1,2 @@
+[console_scripts]
+devdigest = devdigest.cli:main
